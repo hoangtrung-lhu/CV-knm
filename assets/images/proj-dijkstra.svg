@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0F172A"/>
+  <g stroke="rgba(148,163,184,0.16)" stroke-width="1.2">
+    <path d="M80 90 L220 140 L340 70 L500 130 L660 80 L730 190"/>
+    <path d="M90 240 L220 140 L280 280 L450 220 L590 310 L730 190"/>
+    <path d="M130 370 L280 280 L420 370 L590 310 L710 380"/>
+    <path d="M340 70 L450 220 L500 130"/>
+  </g>
+  <path d="M90 240 L220 140 L340 70 L500 130 L660 80 L730 190" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M220 140 L450 220 L590 310 L730 190" fill="none" stroke="#3B82F6" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="90" cy="240" r="10" fill="#F59E0B"/>
+  <circle cx="730" cy="190" r="10" fill="#10B981"/>
+  <rect x="44" y="32" width="330" height="72" rx="12" fill="rgba(17,24,39,0.85)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="64" y="62" fill="#5EEAD4" font-family="monospace" font-size="13" font-weight="700">DIJKSTRA VS A* • PYTHON WEB</text>
+  <text x="64" y="88" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700">50,000 NODES CITY GRAPH</text>
+</svg>

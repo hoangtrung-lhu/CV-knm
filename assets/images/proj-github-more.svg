@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#111827"/>
+  <text x="64" y="92" fill="#5EEAD4" font-family="monospace" font-size="14" font-weight="700">GITHUB.COM/HOANGTRUNG-LHU</text>
+  <text x="64" y="136" fill="#FFFFFF" font-family="sans-serif" font-size="30" font-weight="800">WEB, GRAPHICS &amp; RESEARCH REPOS</text>
+  <g transform="translate(64, 174)">
+    <rect width="208" height="196" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="20" y="42" fill="#93C5FD" font-family="monospace" font-size="12">REPO #01</text>
+    <text x="20" y="78" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">Truyxuathoadondien</text>
+    <text x="20" y="112" fill="#9CA3AF" font-family="sans-serif" font-size="13">Electricity Invoice</text>
+    <text x="20" y="132" fill="#9CA3AF" font-family="sans-serif" font-size="13">Lookup Web System</text>
+  </g>
+  <g transform="translate(296, 174)">
+    <rect width="208" height="196" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="20" y="42" fill="#5EEAD4" font-family="monospace" font-size="12">REPO #02</text>
+    <text x="20" y="78" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">TKWtheocautruc</text>
+    <text x="20" y="112" fill="#9CA3AF" font-family="sans-serif" font-size="13">TKWeb &amp; Final Exam</text>
+    <text x="20" y="132" fill="#9CA3AF" font-family="sans-serif" font-size="13">Semantic Layouts</text>
+  </g>
+  <g transform="translate(528, 174)">
+    <rect width="208" height="196" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="20" y="42" fill="#FBBF24" font-family="monospace" font-size="12">REPO #03</text>
+    <text x="20" y="78" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">MOBA 2D/3D</text>
+    <text x="20" y="112" fill="#9CA3AF" font-family="sans-serif" font-size="13">HTML5 Canvas &amp;</text>
+    <text x="20" y="132" fill="#9CA3AF" font-family="sans-serif" font-size="13">Three.js Prototype</text>
+  </g>
+</svg>

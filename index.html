@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio & CV cá nhân của Đặng Nguyễn Hoàng Trung — Full-stack Web Developer & Electronics Maker tại Đại học Lạc Hồng (LHU)." />
+  <meta name="keywords" content="Đặng Nguyễn Hoàng Trung, Portfolio, CV, Full-stack Web Developer, Electronics Maker, LHU, ESP32, ReactJS" />
+  <meta name="author" content="Đặng Nguyễn Hoàng Trung" />
+  <title>Đặng Nguyễn Hoàng Trung — Full-stack Web Developer &amp; Electronics Maker</title>
+
+  <!-- Google Fonts: Anton & Oswald (Display Headlines with Vietnamese support) + Plus Jakarta Sans (Body) + JetBrains Mono (Technical Meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ========================================================================
+       [A] STICKY NAVBAR
+       Minimalist top bar with backdrop-blur, brand left, smooth nav center,
+       VI/EN toggle + Contact Me pill button right.
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="navbar-brand" aria-label="Trang chủ Đặng Nguyễn Hoàng Trung">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ĐẶNG NGUYỄN HOÀNG TRUNG</span>
+      </a>
+
+      <nav class="navbar-links" aria-label="Điều hướng chính">
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#achievements" class="nav-link" data-i18n="nav.achievements">Achievements</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#showcase" class="nav-link" data-i18n="nav.showcase">Hardware &amp; UI</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Chuyển đổi ngôn ngữ Việt / Anh">
+          <span class="lang-option active" data-lang="vi">VI</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-option" data-lang="en">EN</span>
+        </button>
+
+        <a href="#contact" class="btn btn-pill btn-dark nav-cta" data-i18n="nav.contact">Contact Me</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <a href="#about" class="mobile-link" data-i18n="nav.about">About</a>
+        <a href="#achievements" class="mobile-link" data-i18n="nav.achievements">Achievements</a>
+        <a href="#skills" class="mobile-link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="mobile-link" data-i18n="nav.projects">Projects</a>
+        <a href="#showcase" class="mobile-link" data-i18n="nav.showcase">Hardware &amp; UI</a>
+        <a href="#contact" class="btn btn-pill btn-dark mobile-cta" data-i18n="nav.contact">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================================
+         [B] HERO SECTION (100vh, 3 Columns + Interactive Dual-Layer Portrait)
+         ======================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <!-- Left Column: Display Name + 3 Concise Info Lines + Swap Layer Button -->
+        <div class="hero-left">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-tag" data-i18n="hero.eyebrow">PORTFOLIO &amp; CV • 2026 EDITION</span>
+          </div>
+
+          <h1 class="hero-title" aria-label="Đặng Nguyễn Hoàng Trung">
+            <span class="title-line">ĐẶNG</span>
+            <span class="title-line">NGUYỄN</span>
+            <span class="title-line title-accent">HOÀNG TRUNG</span>
+          </h1>
+
+          <ul class="hero-meta-list">
+            <li class="hero-meta-item">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span data-i18n="hero.role">Full-stack Web Developer &amp; Electronics Maker</span>
+            </li>
+            <li class="hero-meta-item">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span data-i18n="hero.edu">Đại học Lạc Hồng (LHU) – CNTT &amp; Điện tử (Lớp 25CT112 | MSSV: 125000478)</span>
+            </li>
+            <li class="hero-meta-item">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-i18n="hero.location">Đồng Nai / TP. Hồ Chí Minh</span>
+            </li>
+          </ul>
+
+          <!-- Bottom-left Swap Layer Control -->
+          <div class="hero-swap-wrap">
+            <button type="button" class="btn-swap-layer" id="swapLayerBtn">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="17 1 21 5 17 9"></polyline>
+                <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                <polyline points="7 23 3 19 7 15"></polyline>
+                <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+              </svg>
+              <span data-i18n="hero.swapBtn">Đổi lớp ảnh / Swap Layer</span>
+            </button>
+            <span class="layer-status" id="layerStatus" data-i18n="hero.layerReal">Lớp trên: Chân dung thật</span>
+          </div>
+        </div>
+
+        <!-- Center Column: Interactive Dual-Layer Canvas Portrait Mask -->
+        <!-- HƯỚNG DẪN THAY ẢNH CHÂN DUNG:
+             Thay 2 file PNG tách nền (cùng kích thước & góc mặt) tại:
+             - assets/images/avatar-real.png (Ảnh chân dung thật)
+             - assets/images/avatar-art.png  (Ảnh vẽ chì / nghệ thuật mạch điện tử) -->
+        <div class="hero-center">
+          <div class="portrait-stage" id="portraitStage" role="img" aria-label="Ảnh chân dung tương tác của Đặng Nguyễn Hoàng Trung">
+            <div class="portrait-backdrop-ring" aria-hidden="true"></div>
+            <div class="portrait-backdrop-grid" aria-hidden="true"></div>
+            <canvas id="portraitCanvas" class="portrait-canvas" data-real-src="assets/images/avatar-real.png" data-art-src="assets/images/avatar-art.png"></canvas>
+            <div class="portrait-hint" id="portraitHint">
+              <span class="hint-pulse" aria-hidden="true"></span>
+              <span data-i18n="hero.hint">Di chuột hoặc chạm để lộ lớp mạch nghệ thuật</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Compact Quick Specs -->
+        <aside class="hero-right" aria-label="Thông tin nhanh">
+          <div class="quick-info-card">
+            <div class="quick-info-header">
+              <span class="mono-label">SYS.PROFILE // 01</span>
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.statusShort">READY</span>
+              </span>
+            </div>
+
+            <dl class="quick-specs">
+              <div class="spec-row">
+                <dt data-i18n="hero.dobLabel">Sinh năm</dt>
+                <dd data-i18n="hero.dobValue">16/02/2007 – 19 tuổi</dd>
+              </div>
+              <div class="spec-row">
+                <dt>GitHub</dt>
+                <dd>
+                  <a href="https://github.com/hoangtrung-lhu" target="_blank" rel="noopener noreferrer" class="spec-link">@hoangtrung-lhu</a>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="hero.phoneLabel">SĐT</dt>
+                <dd>
+                  <a href="tel:0584934075" class="spec-link">0584 934 075</a>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="hero.statusLabel">Trạng thái</dt>
+                <dd class="spec-highlight" data-i18n="hero.statusValue">Sẵn sàng thực tập / Dự án</dd>
+              </div>
+            </dl>
+
+            <div class="quick-scroll-cue">
+              <a href="#about" class="scroll-cue-link">
+                <span data-i18n="hero.scroll">Khám phá hồ sơ</span>
+                <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         [C] ABOUT & EDUCATION SECTION (Dark Contrast Ribbon #111827 + Glassmorphism)
+         ======================================================================== -->
+    <section class="about-section" id="about">
+      <div class="about-glow-orb about-glow-1" aria-hidden="true"></div>
+      <div class="about-glow-orb about-glow-2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-header-dark reveal">
+          <span class="section-index mono-label">01 / PROFILE &amp; EDUCATION</span>
+          <h2 class="section-title-display text-white" data-i18n="about.heading">ABOUT &amp; EDUCATION</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Bio & Direction + Core Coursework Pills -->
+          <div class="about-col-left reveal">
+            <div class="glass-card glass-card-lg">
+              <h3 class="glass-card-title" data-i18n="about.bioTitle">GIỚI THIỆU &amp; ĐỊNH HƯỚNG</h3>
+              <p class="about-bio-text" data-i18n="about.bioText">
+                Đặng Nguyễn Hoàng Trung (sinh ngày 16/02/2007), sinh viên chuyên ngành Công nghệ thông tin &amp; Điện tử tại Đại học Lạc Hồng (LHU), theo đuổi định hướng Full-stack Web Developer &amp; Electronics Maker. Kết hợp tư duy phát triển phần mềm hiện đại (ReactJS, Node.js, AI/RAG, đồ họa 3D) với khả năng thiết kế, chế tạo phần cứng nhúng (ESP32, Arduino, robot tự hành) để tạo ra các sản phẩm công nghệ toàn diện và thực tiễn.
+              </p>
+
+              <div class="coursework-block">
+                <span class="coursework-label" data-i18n="about.coursesLabel">MÔN HỌC TRỌNG TÂM</span>
+                <div class="pill-tag-group">
+                  <span class="glass-pill" data-i18n="about.course1">Hệ quản trị CSDL (DBMS)</span>
+                  <span class="glass-pill" data-i18n="about.course2">Cấu trúc dữ liệu &amp; Giải thuật (DSA)</span>
+                  <span class="glass-pill" data-i18n="about.course3">Toán rời rạc (Discrete Mathematics)</span>
+                  <span class="glass-pill" data-i18n="about.course4">Mạng máy tính</span>
+                  <span class="glass-pill" data-i18n="about.course5">Lập trình &amp; Thiết kế Web</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Education & Academic Profile -->
+          <div class="about-col-right reveal">
+            <div class="glass-card glass-card-lg">
+              <h3 class="glass-card-title" data-i18n="about.eduTitle">THÔNG TIN HỌC VẤN &amp; HỒ SƠ</h3>
+
+              <dl class="edu-spec-list">
+                <div class="edu-spec-row">
+                  <dt data-i18n="about.schoolLabel">Trường</dt>
+                  <dd data-i18n="about.schoolValue">Đại học Lạc Hồng (Lac Hong University – LHU), Đồng Nai</dd>
+                </div>
+                <div class="edu-spec-row">
+                  <dt data-i18n="about.majorLabel">Chuyên ngành</dt>
+                  <dd data-i18n="about.majorValue">Công nghệ thông tin &amp; Điện tử – Lớp 25CT112</dd>
+                </div>
+                <div class="edu-spec-row">
+                  <dt data-i18n="about.studentIdLabel">Mã số sinh viên (MSSV)</dt>
+                  <dd class="mono-value">125000478</dd>
+                </div>
+                <div class="edu-spec-row">
+                  <dt data-i18n="about.areaLabel">Khu vực</dt>
+                  <dd data-i18n="about.areaValue">Đồng Nai / TP. Hồ Chí Minh</dd>
+                </div>
+
+                <!-- ============================================================
+                     CÁC TRƯỜNG MỞ RỘNG TÙY CHỌN (Bỏ comment để hiển thị khi cần)
+                     ============================================================
+                <div class="edu-spec-row">
+                  <dt>GPA &amp; Dự kiến tốt nghiệp</dt>
+                  <dd>3.x / 4.0 • Dự kiến tốt nghiệp: 2029</dd>
+                </div>
+                <div class="edu-spec-row">
+                  <dt>Trình độ ngoại ngữ</dt>
+                  <dd>Đọc hiểu tài liệu kỹ thuật / TOEIC xxx / IELTS x.x</dd>
+                </div>
+                -->
+              </dl>
+
+              <!-- Highlight Dual-Focus Strip -->
+              <div class="dual-focus-strip">
+                <div class="focus-mini-card">
+                  <span class="focus-mini-kicker">SOFTWARE</span>
+                  <strong data-i18n="about.focusSoftware">Full-stack Web &amp; AI/RAG</strong>
+                </div>
+                <div class="focus-mini-card">
+                  <span class="focus-mini-kicker">HARDWARE</span>
+                  <strong data-i18n="about.focusHardware">ESP32 / Embedded &amp; Robotics</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         [D] ACHIEVEMENTS, COMPETITIONS & ACTIVITIES SECTION
+         ======================================================================== -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-top">
+            <span class="section-index mono-label">02 / MILESTONES &amp; CERTIFICATES</span>
+          </div>
+          <h2 class="section-title-display" data-i18n="achievements.heading">ACHIEVEMENTS &amp; ACTIVITIES</h2>
+          <p class="section-subtitle" data-i18n="achievements.subtitle">
+            Các chứng chỉ khởi nghiệp, cuộc thi học thuật – công nghệ và hoạt động đóng góp cộng đồng.
+          </p>
+        </div>
+
+        <div class="achievements-grid" id="achievementsGrid">
+          <!-- Rendered cleanly from js/data.js for bilingual VI/EN & detail modal support -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         [E] SKILLS SECTION (3x2 Bento Grid)
+         ======================================================================== -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-top">
+            <span class="section-index mono-label">03 / TECHNICAL ARSENAL</span>
+          </div>
+          <h2 class="section-title-display" data-i18n="skills.heading">SKILLS</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Hệ thống kỹ năng kết hợp giữa phát triển phần mềm Full-stack, cơ sở dữ liệu, mạng máy tính và thiết kế mạch nhúng IoT.
+          </p>
+        </div>
+
+        <div class="skills-bento-grid" id="skillsGrid">
+          <!-- 6 Bento Cards populated from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         [F] PROJECTS SECTION (Filter Tabs + 2-Col Grid + Detail Modal)
+         ======================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-index mono-label">04 / SELECTED WORKS</span>
+            <h2 class="section-title-display" data-i18n="projects.heading">PROJECTS</h2>
+          </div>
+
+          <!-- Smooth Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Lọc dự án theo danh mục">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true" data-i18n="projects.filterAll">Tất cả</button>
+            <button type="button" class="filter-tab" data-filter="web-ai" role="tab" aria-selected="false" data-i18n="projects.filterWebAi">Web &amp; AI</button>
+            <button type="button" class="filter-tab" data-filter="embedded-iot" role="tab" aria-selected="false" data-i18n="projects.filterEmbedded">Embedded &amp; IoT</button>
+            <button type="button" class="filter-tab" data-filter="algo-research" role="tab" aria-selected="false" data-i18n="projects.filterAlgo">Thuật toán &amp; Nghiên cứu</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 9 Project Cards rendered dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         [G] FEATURED SHOWCASE (Web UI & Electronics Lab)
+         ======================================================================== -->
+    <section class="section section-tinted" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono-label">05 / HARDWARE &amp; UI SPOTLIGHT</span>
+          <h2 class="section-title-display" data-i18n="showcase.heading">FEATURED SHOWCASE</h2>
+        </div>
+
+        <!-- Subsection 1: FEATURED WEB & AI (Alternating Left-Right) -->
+        <div class="showcase-subblock">
+          <div class="showcase-subhead reveal">
+            <h3 class="showcase-subtitle">FEATURED WEB &amp; AI</h3>
+            <span class="mono-label">UI/UX • FULL-STACK • RAG</span>
+          </div>
+
+          <div class="showcase-alternating">
+            <!-- Spotlight 1: NOVA STORE -->
+            <article class="spotlight-row reveal">
+              <div class="spotlight-media">
+                <!-- Thay ảnh screenshot NOVA STORE thực tế tại assets/images/proj-nova-store.jpg -->
+                <img src="assets/images/proj-nova-store.jpg" alt="Giao diện thương mại điện tử NOVA STORE tích hợp VietQR" loading="lazy" />
+              </div>
+              <div class="spotlight-content">
+                <span class="spotlight-tag">E-COMMERCE • VIETQR AUTO-PAYMENT</span>
+                <h4 class="spotlight-title">NOVA STORE (NOVA SHOP)</h4>
+                <p class="spotlight-desc" data-i18n="showcase.novaDesc">
+                  Nền tảng thương mại điện tử Full-stack tối ưu trải nghiệm mua sắm hiện đại với React, Vite và Tailwind CSS. Kết hợp Firebase Auth/Firestore, Supabase để đồng bộ dữ liệu thời gian thực và tích hợp quy trình thanh toán tự động qua mã VietQR.
+                </p>
+                <div class="spotlight-actions">
+                  <!-- Thay dấu # bằng URL Live Demo và GitHub Repo thực tế -->
+                  <a href="https://github.com/hoangtrung-lhu" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-teal">
+                    LIVE DEMO &rarr;
+                  </a>
+                  <a href="https://github.com/hoangtrung-lhu" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-outline">
+                    GITHUB REPO &rarr;
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Spotlight 2: Art Five Design & Gia sư ảo (Reversed) -->
+            <article class="spotlight-row spotlight-reversed reveal">
+              <div class="spotlight-media">
+                <!-- Thay ảnh screenshot Art Five Design / Gia sư ảo tại assets/images/proj-art-five.svg hoặc .png -->
+                <img src="assets/images/proj-art-five.svg" alt="Giao diện Dark Mode và Glassmorphism của Art Five Design và Gia sư ảo" loading="lazy" />
+              </div>
+              <div class="spotlight-content">
+                <span class="spotlight-tag">DARK MODE • GLASSMORPHISM • OFFLINE RAG</span>
+                <h4 class="spotlight-title" data-i18n="showcase.artTitle">ART FIVE DESIGN &amp; GIA SƯ ẢO</h4>
+                <p class="spotlight-desc" data-i18n="showcase.artDesc">
+                  Bộ đôi dự án đề cao thẩm mỹ giao diện Dark Mode &amp; hiệu ứng kính mờ Glassmorphism chuẩn pixel-perfect từ Figma: từ trang trưng bày tích hợp robot Cruzr (Art Five Design) đến hệ thống học tập THPT kiến trúc Offline RAG (Gia sư ảo).
+                </p>
+                <div class="spotlight-actions">
+                  <!-- Thay dấu # bằng URL Live Demo và GitHub Repo thực tế -->
+                  <a href="https://github.com/hoangtrung-lhu" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-blue">
+                    LIVE DEMO &rarr;
+                  </a>
+                  <a href="https://github.com/hoangtrung-lhu" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-outline">
+                    GITHUB REPO &rarr;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Subsection 2: ELECTRONICS & IOT MAKER LAB -->
+        <div class="showcase-subblock lab-subblock">
+          <div class="lab-intro-bar reveal">
+            <div>
+              <h3 class="showcase-subtitle">ELECTRONICS &amp; IOT MAKER LAB</h3>
+              <p class="lab-intro-desc" data-i18n="showcase.labDesc">
+                Không chỉ dừng ở phần mềm, mọi ý tưởng đều được hiện thực hóa trên bàn mạch thực tế: từ đo kiểm thông lượng Wi-Fi tốc độ cao trên ESP32-S3, chế tạo xe robot tự hành đa cảm biến đến thiết kế hệ thống điều khiển IoT qua trình duyệt.
+              </p>
+            </div>
+            <span class="mono-label lab-badge">HARDWARE BENCH • LHU</span>
+          </div>
+
+          <div class="lab-strip-grid">
+            <!-- Frame 1: Benchmark ESP32-S3 (>110 Mbps) -->
+            <figure class="lab-frame reveal">
+              <div class="lab-img-wrap">
+                <!-- Thay ảnh mạch thực tế Benchmark ESP32-S3 tại assets/images/lab-esp32-s3.svg hoặc .jpg -->
+                <img src="assets/images/lab-esp32-s3.svg" alt="Mạch thử nghiệm Benchmark Wi-Fi 2.4GHz trên ESP32-S3 đạt trên 110 Mbps" loading="lazy" />
+              </div>
+              <figcaption class="lab-caption">
+                <span class="lab-metric">&gt;110 Mbps</span>
+                <strong data-i18n="showcase.lab1Title">Benchmark Wi-Fi ESP32-S3 (N16R8)</strong>
+                <span class="lab-sub" data-i18n="showcase.lab1Sub">Truyền dữ liệu không dây trực tiếp giữa 2 bo mạch</span>
+              </figcaption>
+            </figure>
+
+            <!-- Frame 2: Xe robot tự hành TCRT5000 / HC-SR04 -->
+            <figure class="lab-frame reveal">
+              <div class="lab-img-wrap">
+                <!-- Thay ảnh xe robot thực tế tại assets/images/lab-robot-car.svg hoặc .jpg -->
+                <img src="assets/images/lab-robot-car.svg" alt="Xe robot tự hành dò line TCRT5000 5 kênh và tránh vật cản HC-SR04" loading="lazy" />
+              </div>
+              <figcaption class="lab-caption">
+                <span class="lab-metric">5-CH IR + SONAR</span>
+                <strong data-i18n="showcase.lab2Title">Xe Robot Tự Hành TCRT5000 / HC-SR04</strong>
+                <span class="lab-sub" data-i18n="showcase.lab2Sub">Dò line 5 kênh, tránh vật cản siêu âm &amp; cầu H L293D</span>
+              </figcaption>
+            </figure>
+
+            <!-- Frame 3: Mạch điều khiển Web ESP32 OLED / Relay (Generated realistic workbench image) -->
+            <figure class="lab-frame reveal">
+              <div class="lab-img-wrap">
+                <!-- Ảnh thực tế mẫu: assets/images/lab-iot-oled.jpg -->
+                <img src="assets/images/lab-iot-oled.jpg" alt="Mạch điều khiển Web ESP32 với màn hình OLED SH1106 và Relay" loading="lazy" />
+              </div>
+              <figcaption class="lab-caption">
+                <span class="lab-metric">ZERO-APP IP WEB</span>
+                <strong data-i18n="showcase.lab3Title">Mạch Điều Khiển Web ESP32 OLED / Relay</strong>
+                <span class="lab-sub" data-i18n="showcase.lab3Sub">Hiển thị IP trên OLED SH1106 &amp; đóng ngắt Relay qua Web</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         [H] CONTACT & FOOTER (Click-to-copy + Toast + Back to Top)
+         ======================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-head">
+            <div>
+              <span class="section-index mono-label">06 / GET IN TOUCH</span>
+              <h2 class="section-title-display" data-i18n="contact.heading">LET'S CONNECT</h2>
+              <p class="contact-lead" data-i18n="contact.lead">
+                Sẵn sàng trao đổi về cơ hội thực tập, dự án phát triển Web Full-stack, AI ứng dụng hoặc thiết kế giải pháp phần cứng nhúng IoT. Bấm vào bất kỳ thẻ nào bên dưới để sao chép nhanh.
+              </p>
+            </div>
+            <div class="contact-identity-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Đặng Nguyễn Hoàng Trung (MSSV: 125000478)</span>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Card 1: Email -->
+            <div class="contact-item" data-copy="hoangtrung160207@gmail.com">
+              <div class="contact-item-top">
+                <span class="contact-label">EMAIL</span>
+                <button type="button" class="copy-badge" data-copy-btn="hoangtrung160207@gmail.com" aria-label="Sao chép Email">
+                  <span data-i18n="contact.copy">Sao chép</span>
+                </button>
+              </div>
+              <a href="mailto:hoangtrung160207@gmail.com" class="contact-value">hoangtrung160207@gmail.com</a>
+            </div>
+
+            <!-- Card 2: Phone -->
+            <div class="contact-item" data-copy="0584934075">
+              <div class="contact-item-top">
+                <span class="contact-label" data-i18n="contact.phoneLabel">SỐ ĐIỆN THOẠI</span>
+                <button type="button" class="copy-badge" data-copy-btn="0584934075" aria-label="Sao chép Số điện thoại">
+                  <span data-i18n="contact.copy">Sao chép</span>
+                </button>
+              </div>
+              <a href="tel:0584934075" class="contact-value">0584 934 075</a>
+            </div>
+
+            <!-- Card 3: GitHub -->
+            <div class="contact-item" data-copy="https://github.com/hoangtrung-lhu">
+              <div class="contact-item-top">
+                <span class="contact-label">GITHUB</span>
+                <button type="button" class="copy-badge" data-copy-btn="https://github.com/hoangtrung-lhu" aria-label="Sao chép link GitHub">
+                  <span data-i18n="contact.copy">Sao chép</span>
+                </button>
+              </div>
+              <a href="https://github.com/hoangtrung-lhu" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/hoangtrung-lhu</a>
+            </div>
+
+            <!-- Card 4: Location -->
+            <div class="contact-item" data-copy="Đồng Nai / TP. Hồ Chí Minh">
+              <div class="contact-item-top">
+                <span class="contact-label" data-i18n="contact.locationLabel">KHU VỰC</span>
+                <button type="button" class="copy-badge" data-copy-btn="Đồng Nai / TP. Hồ Chí Minh" aria-label="Sao chép khu vực">
+                  <span data-i18n="contact.copy">Sao chép</span>
+                </button>
+              </div>
+              <span class="contact-value" data-i18n="contact.locationValue">Đồng Nai / TP. Hồ Chí Minh</span>
+            </div>
+
+            <!-- ============================================================
+                 VỊ TRÍ CHỪA SẴN CHO LINKEDIN & ĐỊA CHỈ CỤ THỂ (Bỏ comment để dùng)
+                 ============================================================
+            <div class="contact-item" data-copy="https://linkedin.com/in/your-handle">
+              <div class="contact-item-top">
+                <span class="contact-label">LINKEDIN</span>
+                <button type="button" class="copy-badge" data-copy-btn="https://linkedin.com/in/your-handle">
+                  <span data-i18n="contact.copy">Sao chép</span>
+                </button>
+              </div>
+              <a href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/your-handle</a>
+            </div>
+
+            <div class="contact-item" data-copy="Địa chỉ cụ thể của bạn">
+              <div class="contact-item-top">
+                <span class="contact-label">ĐỊA CHỈ</span>
+                <button type="button" class="copy-badge" data-copy-btn="Địa chỉ cụ thể của bạn">
+                  <span data-i18n="contact.copy">Sao chép</span>
+                </button>
+              </div>
+              <span class="contact-value">Số nhà / Phường / TP. Biên Hòa, Đồng Nai</span>
+            </div>
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-name">ĐẶNG NGUYỄN HOÀNG TRUNG</span>
+        <span class="footer-meta" data-i18n="footer.copy">&copy; 2026 • Thiết kế tối giản Editorial • Sẵn sàng cho GitHub Pages</span>
+      </div>
+
+      <button type="button" class="btn-back-top" id="backToTopBtn" aria-label="Cuộn lên đầu trang">
+        <span data-i18n="footer.top">Back to Top</span>
+        <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="12" y1="19" x2="12" y2="5"></line>
+          <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       DETAIL MODAL (Shared by Projects & Achievements)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Đóng hộp thoại">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-media-wrap">
+        <img src="" alt="" id="modalImage" class="modal-image" />
+        <span class="modal-time-badge" id="modalTime"></span>
+      </div>
+
+      <div class="modal-body">
+        <span class="modal-category mono-label" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="modal-section" id="modalFeaturesSection">
+          <h4 class="modal-subhead" data-i18n="modal.highlights">Điểm nổi bật &amp; Thực hiện</h4>
+          <ul class="modal-feature-list" id="modalFeatures"></ul>
+        </div>
+
+        <div class="modal-section" id="modalTechSection">
+          <h4 class="modal-subhead" data-i18n="modal.techStack">Công nghệ &amp; Công cụ</h4>
+          <div class="modal-tech-tags" id="modalTech"></div>
+        </div>
+
+        <div class="modal-actions" id="modalActions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-teal" id="modalDemoLink">
+            LIVE DEMO &rarr;
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-pill btn-dark" id="modalRepoLink">
+            GITHUB REPO &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Copy-to-Clipboard -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

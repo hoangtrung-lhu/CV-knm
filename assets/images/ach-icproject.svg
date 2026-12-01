@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#111827"/>
+  <g stroke="rgba(37,99,235,0.28)" stroke-width="2" fill="none">
+    <path d="M510 80 H620 L660 120 V220"/>
+    <path d="M540 360 H650 L690 320 V240"/>
+    <circle cx="510" cy="80" r="5" fill="#3B82F6"/>
+    <circle cx="660" cy="220" r="5" fill="#5EEAD4"/>
+    <circle cx="540" cy="360" r="5" fill="#F59E0B"/>
+  </g>
+  <rect x="490" y="135" width="170" height="170" rx="22" fill="#1F2937" stroke="#3B82F6" stroke-width="2"/>
+  <text x="575" y="212" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="26" font-weight="800">IC 2027</text>
+  <text x="575" y="242" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="13">TEAM: BADASS</text>
+  <text x="80" y="135" fill="#60A5FA" font-family="monospace" font-size="14" letter-spacing="2">ENGINEERING COMPETITION • 2027</text>
+  <text x="80" y="192" fill="#FFFFFF" font-family="sans-serif" font-size="38" font-weight="800">IC PROJECT 2027</text>
+  <text x="80" y="236" fill="#E5E7EB" font-family="sans-serif" font-size="20" font-weight="600">Team "Badass" R&amp;D Division</text>
+  <text x="80" y="278" fill="#9CA3AF" font-family="sans-serif" font-size="15">Researching &amp; engineering full-stack + embedded</text>
+  <text x="80" y="302" fill="#9CA3AF" font-family="sans-serif" font-size="15">hardware product architectures.</text>
+</svg>

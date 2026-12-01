@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0B1120"/>
+  <circle cx="200" cy="120" r="160" fill="rgba(37,99,235,0.28)"/>
+  <circle cx="620" cy="340" r="170" fill="rgba(13,148,136,0.28)"/>
+  <rect x="70" y="55" width="660" height="340" rx="22" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.2)"/>
+  <text x="110" y="114" fill="#5EEAD4" font-family="monospace" font-size="13" font-weight="700">OFFLINE RAG ARCHITECTURE • GLASSMORPHISM</text>
+  <text x="110" y="168" fill="#FFFFFF" font-family="sans-serif" font-size="38" font-weight="800">GIA SƯ ẢO THPT</text>
+  <rect x="110" y="198" width="580" height="72" rx="12" fill="rgba(17,24,39,0.65)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="132" y="228" fill="#93C5FD" font-family="monospace" font-size="12">QUERY &gt; Local Vector Index Retrieval</text>
+  <text x="132" y="252" fill="#E5E7EB" font-family="sans-serif" font-size="14">Trả lời chính xác kiến thức Toán – Lý – Hóa – Văn không cần Internet</text>
+  <rect x="110" y="294" width="165" height="36" rx="18" fill="#2563EB"/>
+  <text x="192" y="317" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="700">100% OFFLINE RAG</text>
+</svg>

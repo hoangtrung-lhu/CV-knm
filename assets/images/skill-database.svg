@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#F8FAFC"/>
+  <rect x="40" y="36" width="720" height="378" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="40" y="36" width="720" height="44" rx="18" fill="#1E293B"/>
+  <text x="68" y="63" fill="#5EEAD4" font-family="monospace" font-size="13" font-weight="700">SQL SERVER 2014 (SSMS • ERD) • MYSQL • FIREBASE • SUPABASE</text>
+  <!-- ERD Table 1 -->
+  <rect x="68" y="106" width="195" height="150" rx="10" fill="#F8FAFC" stroke="#2563EB" stroke-width="2"/>
+  <rect x="68" y="106" width="195" height="32" rx="10" fill="#2563EB"/>
+  <text x="165" y="127" text-anchor="middle" fill="#FFF" font-family="monospace" font-size="12" font-weight="700">USERS (PK)</text>
+  <text x="84" y="160" fill="#1E293B" font-family="monospace" font-size="11">🔑 id_user INT</text>
+  <text x="84" y="182" fill="#475569" font-family="monospace" font-size="11">email VARCHAR(100)</text>
+  <text x="84" y="204" fill="#475569" font-family="monospace" font-size="11">role NVARCHAR(30)</text>
+  <text x="84" y="226" fill="#475569" font-family="monospace" font-size="11">created_at DATE</text>
+  <!-- Relationship Line -->
+  <path d="M263 160 H335" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="270" cy="160" r="4" fill="#2563EB"/>
+  <!-- ERD Table 2 -->
+  <rect x="335" y="106" width="205" height="150" rx="10" fill="#F8FAFC" stroke="#0D9488" stroke-width="2"/>
+  <rect x="335" y="106" width="205" height="32" rx="10" fill="#0D9488"/>
+  <text x="437" y="127" text-anchor="middle" fill="#FFF" font-family="monospace" font-size="12" font-weight="700">ORDERS (FK)</text>
+  <text x="351" y="160" fill="#1E293B" font-family="monospace" font-size="11">🔑 id_order INT</text>
+  <text x="351" y="182" fill="#0D9488" font-family="monospace" font-size="11">🔗 id_user INT</text>
+  <text x="351" y="204" fill="#475569" font-family="monospace" font-size="11">total_vnd DECIMAL</text>
+  <text x="351" y="226" fill="#475569" font-family="monospace" font-size="11">vietqr_ref VARCHAR</text>
+  <!-- Cloud DB Pills -->
+  <rect x="564" y="106" width="168" height="68" rx="12" fill="#FEF3C7" stroke="#F59E0B"/>
+  <text x="648" y="137" text-anchor="middle" fill="#92400E" font-family="sans-serif" font-size="16" font-weight="800">Firebase</text>
+  <text x="648" y="157" text-anchor="middle" fill="#B45309" font-family="monospace" font-size="11">Auth &amp; Firestore</text>
+  <rect x="564" y="188" width="168" height="68" rx="12" fill="#ECFDF5" stroke="#10B981"/>
+  <text x="648" y="219" text-anchor="middle" fill="#065F46" font-family="sans-serif" font-size="16" font-weight="800">Supabase</text>
+  <text x="648" y="239" text-anchor="middle" fill="#047857" font-family="monospace" font-size="11">PostgreSQL Sync</text>
+  <!-- T-SQL Bar -->
+  <rect x="68" y="280" width="664" height="106" rx="12" fill="#0F172A"/>
+  <text x="90" y="312" fill="#5EEAD4" font-family="monospace" font-size="12">T-SQL // SSMS 2014 + MySQL</text>
+  <text x="90" y="340" fill="#E2E8F0" font-family="monospace" font-size="13">SELECT u.email, SUM(o.total_vnd) FROM Users u</text>
+  <text x="90" y="364" fill="#93C5FD" font-family="monospace" font-size="13">INNER JOIN Orders o ON u.id_user = o.id_user GROUP BY u.email;</text>
+</svg>
